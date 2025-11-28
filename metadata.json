@@ -1,0 +1,8 @@
+{
+  "name": "Mathematics 11-latest 2",
+  "description": "Complete learning companion for Sri Lanka Year 11 Mathematics (Tamil & English Medium) with AI Tutor and Exam prep.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
